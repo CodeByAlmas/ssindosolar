@@ -609,3 +609,36 @@ h1,h2,h3,h4{font-family:var(--fh);font-weight:700;letter-spacing:-.03em;line-hei
     transform: translateX(-33.333%);
   }
 }
+
+/* =========================================================
+   MOBILE-SAFE PRELOADER & TRANSITION LOCK
+   ========================================================= */
+.pl4,
+.pl3-g,
+.tg2 {
+  width: 100%;
+  height: 100dvh;
+  max-width: 100vw;
+  overflow: hidden;
+  touch-action: none;
+}
+
+.pl4-logo {
+  width: min(86vw, 660px);
+  max-height: 45dvh;
+}
+
+@media (max-width: 560px) {
+  .pl4-logo {
+    width: 88vw;
+  }
+  .tg2-mark {
+    width: 72px;
+  }
+  .tg2-label {
+    font-size: clamp(2.1rem, 12vw, 4rem);
+  }
+  .tg2-wire {
+    width: 72vw;
+  }
+}
